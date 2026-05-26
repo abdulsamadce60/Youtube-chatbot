@@ -1,0 +1,10 @@
+youtube-transcript-api
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-core
+huggingface-hub
+sentence-transformers
+faiss-cpu
+tiktoken
+python-dotenv
